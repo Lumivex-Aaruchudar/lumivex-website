@@ -315,6 +315,9 @@ h3 { font-size: 1.55rem; }
   align-items: center;
   margin-bottom: 1.5rem;
 }
+.band-follow { margin-top: 3.5rem; }
+.section-head + .principle-row { margin-top: 0; }
+.band-intro { max-width: 42rem; margin-bottom: 1.25rem; }
 .framework-band {
   display: grid;
   gap: 0.4rem;

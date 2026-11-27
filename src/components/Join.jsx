@@ -94,19 +94,20 @@ export default function Join() {
     <section className="section section-navy" id="take-part">
       <div className="wrap">
         <header className="section-head">
-          <p className="kicker kicker-gold">Take part</p>
-          <h2>Two ways to be involved.</h2>
+          <p className="kicker kicker-gold">Join</p>
+          <h2>Be part of the science behind human intelligence.</h2>
           <p className="lede">
-            Join the community if you want to follow and contribute to the lab.
-            Be a part of research if you want to take part in the work itself.
+            Researchers, scientists, data professionals, academics, and scientific
+            writers are welcome. Neuroscience, cognitive science, research methods,
+            data engineering, and scientific communication all have a place in the work.
           </p>
         </header>
         <div className="forms-pair">
           <Enquiry
             id="join"
             kicker="Community"
-            title="Join the community"
-            lede="For researchers, writers, and professionals who want a place in the LUMIVEX NEURA LABS community."
+            title="Join our research community"
+            lede="For people who want to follow the lab, contribute a discipline, or open a collaboration."
             noteLabel="Why do you want to join?"
             submitLabel="Join the community"
             fields={[

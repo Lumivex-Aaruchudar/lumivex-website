@@ -1,5 +1,6 @@
 import About from "./components/About.jsx"
 import Community from "./components/Community.jsx"
+import Explore from "./components/Explore.jsx"
 import Footer from "./components/Footer.jsx"
 import Header from "./components/Header.jsx"
 import Hero from "./components/Hero.jsx"
@@ -17,6 +18,7 @@ export default function App() {
         <ResearchDevelopment />
         <Community />
         <Join />
+        <Explore />
       </main>
       <Footer />
     </>

@@ -1,9 +1,9 @@
 import { useState } from "react"
-import { steps, visionPoints } from "../data.js"
+import { aims, foundations, steps, visionPoints } from "../data.js"
 
 const modes = [
-  { id: "research", label: "Research" },
-  { id: "development", label: "Development" },
+  { id: "research", label: "Research vision" },
+  { id: "development", label: "Scientific approach" },
 ]
 
 export default function ResearchDevelopment() {
@@ -22,11 +22,11 @@ export default function ResearchDevelopment() {
       <div className="wrap rd-intro">
         <header className="section-head">
           <p className="kicker">Research & Development</p>
-          <h2>One programme. Research and development together.</h2>
+          <h2>A longitudinal and multidimensional record of human intelligence.</h2>
           <p className="lede">
-            Research asks how cognitive performance changes across dimensions and
-            across time. Development turns those questions into a method: how an
-            observation is collected, compared, and documented.
+            Cognitive performance is not one measurement. The research vision is
+            a structured body of human intelligence data, studied across
+            dimensions and across time.
           </p>
         </header>
         <figure className="shot shot-portrait">
@@ -36,8 +36,21 @@ export default function ResearchDevelopment() {
           />
         </figure>
       </div>
-      <div className="wrap">
-        <div className="tabs" role="tablist" aria-label="Research and development">
+      <div className="wrap principle-row">
+        {foundations.map((item) => (
+          <article key={item.id}>
+            <h3>{item.title}</h3>
+            <p>{item.body}</p>
+          </article>
+        ))}
+      </div>
+      <div className="wrap band-follow">
+        <p className="lede band-intro">
+          {mode === "research"
+            ? "How cognitive performance can be understood through several dimensions, and through records kept over time."
+            : "From individual measurements to meaningful intelligence data. The approach is structured collection, organisation, and analysis."}
+        </p>
+        <div className="tabs" role="tablist" aria-label="Research vision and scientific approach">
           {modes.map((item) => (
             <button
               key={item.id}
@@ -68,7 +81,7 @@ export default function ResearchDevelopment() {
             ))}
           </div>
           <article className="detail" aria-live="polite">
-            <p className="kicker">{mode === "research" ? "Research" : "Development"}</p>
+            <p className="kicker">{mode === "research" ? "Research vision" : "Scientific approach"}</p>
             <h3>{current.title}</h3>
             <p>{current.body}</p>
           </article>
@@ -77,18 +90,46 @@ export default function ResearchDevelopment() {
       <div className="wrap framework-band">
         <p className="stat">26</p>
         <div>
-          <h3>Primary parameters in development.</h3>
+          <h3>A structured approach of 26 primary parameters.</h3>
           <p>
-            A proprietary set of 26 defined parameters organises selected
-            dimensions of cognitive performance, so observations can be recorded
-            and compared with one method. The aim is a record, not a score for
-            its own sake.
+            A proprietary framework of 26 defined primary parameters organises
+            selected dimensions of cognitive performance. Observations can be
+            recorded, analysed, and compared through one method. The aim is a
+            meaningful record for scientific investigation, not a score on its own.
           </p>
           <p>
-            Parameter definitions, validation status, and any patent statement
-            will be published only when they have been scientifically verified.
+            Detailed parameter definitions, validation status, and any
+            patent-related statement will be published only when the work has
+            been scientifically patented and verified.
           </p>
         </div>
+      </div>
+      <div className="wrap band-follow">
+        <header className="section-head">
+          <p className="kicker">Human intelligence data initiative</p>
+          <h2>Structured records. Meaningful patterns.</h2>
+          <p className="lede">
+            Human intelligence cannot be understood from an isolated measurement.
+            The initiative is an organised architecture for cognitive data:
+            individual records, observations over time, and datasets that stay
+            reliable, analysable, and responsibly held.
+          </p>
+        </header>
+        <div className="principle-row">
+          {aims.map((item) => (
+            <article key={item.n}>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </article>
+          ))}
+        </div>
+        <blockquote className="pull">
+          <p>
+            The future of this research will be shaped by the questions that are
+            asked, and by the quality, consistency, and depth of the data
+            available to answer them.
+          </p>
+        </blockquote>
       </div>
     </section>
   )

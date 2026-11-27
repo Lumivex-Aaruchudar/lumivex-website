@@ -3,19 +3,23 @@ export default function Hero() {
     <section className="hero" id="top">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">LUMIVEX NEURA LABS · Science arm of Aaruchudar</p>
-          <h1>Illuminating the Future Intelligence</h1>
+          <p className="eyebrow">LUMIVEX NEURA LABS · Research arm of Aaruchudar</p>
+          <h1>Advancing the science of human intelligence.</h1>
+          <p className="manifesto">
+            Science is the foundation. Data is the language. Human intelligence is the focus.
+          </p>
           <p className="lede">
-            LUMIVEX NEURA LABS advances the science of human intelligence through
-            research and development: structured observation, careful method, and
-            a record that can be studied again.
+            LUMIVEX NEURA LABS is the research and scientific development arm of
+            Aaruchudar. The lab studies human intelligence through neuroscience,
+            structured data, and continuous research: how cognition functions,
+            develops, and changes.
           </p>
           <div className="hero-actions">
             <a className="btn btn-gold" href="#research">
-              Explore research
+              Explore our research
             </a>
-            <a className="btn btn-line" href="#participate">
-              Be a part of research
+            <a className="btn btn-line" href="#join">
+              Join our research community
             </a>
           </div>
         </div>

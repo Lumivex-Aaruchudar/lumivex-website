@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { disciplines } from "../data.js"
+import { disciplines, objectives } from "../data.js"
 
 export default function Community() {
   const [index, setIndex] = useState(0)
@@ -13,9 +13,10 @@ export default function Community() {
             <p className="kicker">Research community</p>
             <h2>Different disciplines. One scientific direction.</h2>
             <p className="lede">
-              LUMIVEX NEURA LABS is assembling neuroscientists, doctoral and postdoctoral
-              researchers, cognitive scientists, writers, and technology
-              professionals. Select a discipline to see the work it holds.
+              Scientific progress rarely comes from one discipline alone. The lab
+              brings together neuroscientists, researchers, writers, data
+              professionals, and technology specialists around a structured account
+              of human cognitive performance. Select a discipline to see the work it holds.
             </p>
           </header>
           <figure className="shot">
@@ -44,6 +45,29 @@ export default function Community() {
             <h3>{current.title}</h3>
             <p>{current.body}</p>
           </article>
+        </div>
+        <div className="band-follow">
+          <header className="section-head">
+            <p className="kicker">Long-term objective</p>
+            <h2>A scientific data foundation for human intelligence research.</h2>
+            <p className="lede">
+              A future in which human cognitive information can be recorded,
+              studied, and understood through high-quality scientific datasets.
+              The lab’s direction includes:
+            </p>
+          </header>
+          <ul className="objective-list">
+            {objectives.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <blockquote className="pull">
+            <p>
+              Responsible research, consistent documentation, and continuous
+              knowledge development, in contribution to the wider scientific
+              understanding of human intelligence.
+            </p>
+          </blockquote>
         </div>
       </div>
     </section>

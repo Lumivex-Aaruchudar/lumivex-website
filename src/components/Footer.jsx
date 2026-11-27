@@ -10,7 +10,7 @@ export default function Footer() {
             src="/logo-full.png"
             alt="LUMIVEX NEURA LABS. Illuminating the Future Intelligence."
           />
-          <p className="footer-tag">Illuminating the Future Intelligence</p>
+          <p className="footer-tag">Researching intelligence. Structuring knowledge. Advancing science.</p>
         </div>
         <nav aria-label="Footer">
           {navLinks.map((link) => (
@@ -20,11 +20,13 @@ export default function Footer() {
           ))}
           <a href="#join">Join the community</a>
           <a href="#participate">Be a part of research</a>
+          <a href="#explore">Explore</a>
         </nav>
         <p className="footer-note">
-          LUMIVEX NEURA LABS is the scientific research arm of Aaruchudar. Research records are handled
-          with informed consent, privacy, and purpose. Notes sent from this
-          preview stay in the browser until a form endpoint is connected.
+          LUMIVEX NEURA LABS is the scientific research arm of Aaruchudar. Research
+          data is handled with informed consent, privacy, confidentiality, and a
+          stated purpose. Notes sent from this preview stay in the browser until a
+          form endpoint is connected.
         </p>
       </div>
     </footer>
