@@ -434,7 +434,17 @@ h3 { font-size: 1.55rem; }
   font-weight: 500;
 }
 
-.forms-pair { display: grid; gap: 1rem; }
+.form-stage {
+  display: grid;
+  gap: 1rem;
+  max-width: 40rem;
+}
+.form-stage .seg button {
+  flex: 1 1 12rem;
+  max-width: 100%;
+  white-space: normal;
+  scroll-margin-top: calc(var(--header) + 0.75rem);
+}
 .form-panel {
   scroll-margin-top: calc(var(--header) + 0.75rem);
   padding: 1.5rem 1.4rem;
@@ -495,10 +505,9 @@ textarea { min-height: 8rem; resize: vertical; }
   .wrap { width: min(1120px, calc(100% - 5rem)); }
   .form-card .btn, .form-success .btn { width: auto; justify-self: start; }
   .form-grid { grid-template-columns: 1fr 1fr; }
-  .forms-pair .form-grid { grid-template-columns: 1fr; }
+  .form-stage .form-grid { grid-template-columns: 1fr; }
   .wide { grid-column: 1 / -1; }
-  .forms-pair .form-card .btn,
-  .forms-pair .form-success .btn { width: 100%; }
+  .form-stage .form-success .btn { width: 100%; }
   .section { padding: 6.5rem 0; }
   .principle-row, .explore-grid { grid-template-columns: repeat(3, 1fr); }
   .objective-list { grid-template-columns: 1fr 1fr; }
@@ -541,7 +550,6 @@ textarea { min-height: 8rem; resize: vertical; }
     align-items: center;
     padding: 1.6rem 1.8rem;
   }
-  .forms-pair { grid-template-columns: 1fr 1fr; align-items: start; }
   .hero-logo { order: 0; width: min(420px, 100%); justify-self: center; }
   .hero-grid {
     grid-template-columns: 1.15fr 0.85fr;
