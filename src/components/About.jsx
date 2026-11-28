@@ -1,10 +1,12 @@
+import { asset } from "../asset.js"
+
 export default function About() {
   return (
     <section className="section" id="about">
       <div className="wrap about-grid">
         <figure className="shot">
           <img
-            src="/lab-study.jpg"
+            src={asset("lab-study.jpg")}
             alt="A quiet laboratory, with a gold network model of a brain on the monitor."
           />
         </figure>

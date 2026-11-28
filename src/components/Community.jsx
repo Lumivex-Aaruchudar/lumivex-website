@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { asset } from "../asset.js"
 import { disciplines, objectives } from "../data.js"
 
 export default function Community() {
@@ -21,7 +22,7 @@ export default function Community() {
           </header>
           <figure className="shot">
             <img
-              src="/research-community.jpg"
+              src={asset("research-community.jpg")}
               alt="Three researchers in conversation around a table in a bright lab."
             />
           </figure>

@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { asset } from "../asset.js"
 import { aims, foundations, steps, visionPoints } from "../data.js"
 
 const modes = [
@@ -31,7 +32,7 @@ export default function ResearchDevelopment() {
         </header>
         <figure className="shot shot-portrait">
           <img
-            src="/research-work.jpg"
+            src={asset("research-work.jpg")}
             alt="A researcher reviewing an abstract navy and gold waveform on a tablet."
           />
         </figure>

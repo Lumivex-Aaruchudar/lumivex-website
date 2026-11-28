@@ -1,3 +1,5 @@
+import { asset } from "../asset.js"
+
 export default function Hero() {
   return (
     <section className="hero" id="top">
@@ -25,7 +27,7 @@ export default function Hero() {
         </div>
         <img
           className="hero-logo"
-          src="/logo-full.png"
+          src={asset("logo-full.png")}
           alt="LUMIVEX NEURA LABS. Illuminating the Future Intelligence."
         />
       </div>

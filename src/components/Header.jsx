@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react"
+import { asset } from "../asset.js"
 import { navLinks } from "../data.js"
 
 export default function Header() {
@@ -35,7 +36,7 @@ export default function Header() {
     <header className={scrolled || open ? "site-header is-scrolled" : "site-header"}>
       <div className="wrap header-bar">
         <a className="logo" href="#top" onClick={close} aria-label="LUMIVEX NEURA LABS">
-          <img src="/logo-mark.png" alt="" />
+          <img src={asset("logo-mark.png")} alt="" />
           <span className="logo-name">
             <span>
               LUMIVE<span className="logo-x">X</span>

@@ -1,3 +1,4 @@
+import { asset } from "../asset.js"
 import { navLinks } from "../data.js"
 
 export default function Footer() {
@@ -7,7 +8,7 @@ export default function Footer() {
         <div>
           <img
             className="footer-logo"
-            src="/logo-full.png"
+            src={asset("logo-full.png")}
             alt="LUMIVEX NEURA LABS. Illuminating the Future Intelligence."
           />
           <p className="footer-tag">Researching intelligence. Structuring knowledge. Advancing science.</p>
