@@ -10,7 +10,9 @@ import ResearchDevelopment from "./components/ResearchDevelopment.jsx"
 
 export default function App() {
   useEffect(() => {
-    const elements = document.querySelectorAll("[data-reveal]")
+    const elements = document.querySelectorAll(
+      "[data-reveal], main h1, main h2, main h3, main p, main blockquote, main li, .site-footer p, .site-footer li",
+    )
 
     if (!("IntersectionObserver" in window)) {
       elements.forEach((element) => element.classList.add("is-visible"))
@@ -20,52 +22,16 @@ export default function App() {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible")
-            observer.unobserve(entry.target)
-          }
+          entry.target.classList.toggle("is-visible", entry.isIntersecting)
         })
       },
-      { threshold: 0, rootMargin: "160px 0px" },
+      { threshold: 0 },
     )
 
-    let frame = 0
-    const revealNearby = () => {
-      if (frame) return
-
-      frame = window.requestAnimationFrame(() => {
-        frame = 0
-        elements.forEach((element) => {
-          if (element.classList.contains("is-visible")) return
-
-          const bounds = element.getBoundingClientRect()
-          if (bounds.top <= window.innerHeight + 160 && bounds.bottom >= -160) {
-            element.classList.add("is-visible")
-            observer.unobserve(element)
-          }
-        })
-      })
-    }
-
-    const handleVisibilityChange = () => {
-      if (document.visibilityState !== "visible") return
-      if (frame) window.cancelAnimationFrame(frame)
-      frame = 0
-      revealNearby()
-    }
-
     elements.forEach((element) => observer.observe(element))
-    window.addEventListener("scroll", revealNearby, { passive: true })
-    window.addEventListener("resize", revealNearby)
-    document.addEventListener("visibilitychange", handleVisibilityChange)
-    revealNearby()
 
     return () => {
       observer.disconnect()
-      window.removeEventListener("scroll", revealNearby)
-      window.removeEventListener("resize", revealNearby)
-      document.removeEventListener("visibilitychange", handleVisibilityChange)
-      if (frame) window.cancelAnimationFrame(frame)
     }
   }, [])
 
